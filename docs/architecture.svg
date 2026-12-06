@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 600" width="1080" height="600">
+<rect width="1080" height="600" fill="#FFFCF7"/>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2E8F0" stroke-width="0.7"/></pattern></defs>
+<rect width="1080" height="600" fill="url(#grid)"/>
+<text x="30" y="38" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="22" font-weight="700" fill="#111827">agent-guard-sdk — Decorator Guardrails, Per-Step OTel Profiler &amp; Trace-to-Eval Pipeline</text>
+<text x="30" y="57" font-family="'Martian Mono', 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#475569">100% deterministic local guardrails (<0.1 ms) • Zero framework lock-in • Hard step/USD circuit breakers</text>
+<path d="M 38.5 86.8 Q 154.6 88.6 268.9 86.8 Q 279.2 88.8 278.9 98.7 Q 280.5 175.5 280.1 255.8 Q 279.7 267.5 268.8 264.6 Q 156.8 265.7 39.1 265.5 Q 29.6 267.4 29.1 255.2 Q 30.3 177.2 31.4 99.0 Q 29.6 87.1 41.0 89.5" fill="#EEF2FF" stroke="#1D4ED8" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 38.6 88.7 Q 156.5 88.5 269.2 88.9 Q 280.7 87.1 280.4 97.2 Q 278.6 176.3 279.5 255.7 Q 280.4 267.0 271.4 267.4 Q 157.0 266.9 39.4 265.0 Q 30.4 266.1 30.5 254.8 Q 29.1 178.7 30.3 98.6 Q 28.8 87.7 41.2 88.4" fill="none" stroke="#1D4ED8" stroke-width="1.0" opacity="0.55" stroke-linecap="round"/>
+<rect x="192.8" y="98.0" width="77.2" height="20" rx="4" fill="#1D4ED8"/>
+<text x="231.4" y="111.5" text-anchor="middle" font-family="'Martian Mono', 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" fill="#FFFFFF">DECORATOR</text>
+<text x="45.0" y="115.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="15.5" font-weight="700" fill="#111827">1. Python Agent App</text>
+<line x1="44.0" y1="124.0" x2="266.0" y2="124.0" stroke="#1D4ED8" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.55"/>
+<text x="45.0" y="144.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">Any sync or async function</text>
+<text x="45.0" y="162.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">@guard.trace_and_validate(</text>
+<text x="45.0" y="181.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">  model=..., output_model=...</text>
+<text x="45.0" y="199.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">)</text>
+<text x="45.0" y="218.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">Zero framework lock-in</text>
+<text x="45.0" y="236.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">pip install agent-guard-sdk</text>
+<path d="M 356.3 71.0 Q 509.4 71.2 659.9 73.2 Q 669.6 72.0 669.0 83.4 Q 671.5 153.2 668.9 226.9 Q 670.1 237.8 659.5 237.3 Q 506.1 236.1 353.7 237.1 Q 345.2 237.4 346.3 226.4 Q 344.5 154.4 346.3 81.4 Q 344.4 71.8 355.6 71.3" fill="#FEF3C7" stroke="#B45309" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 354.0 72.7 Q 507.8 72.2 658.5 71.2 Q 668.8 71.6 671.2 83.5 Q 671.0 154.0 670.2 228.2 Q 669.5 236.7 660.6 236.5 Q 507.4 236.6 356.0 237.1 Q 343.8 235.5 345.4 225.8 Q 345.5 153.4 345.1 81.5 Q 345.5 70.9 354.7 72.5" fill="none" stroke="#B45309" stroke-width="1.0" opacity="0.55" stroke-linecap="round"/>
+<rect x="603.2" y="82.0" width="56.8" height="20" rx="4" fill="#B45309"/>
+<text x="631.6" y="95.5" text-anchor="middle" font-family="'Martian Mono', 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" fill="#FFFFFF">&lt;0.1ms</text>
+<text x="360.0" y="99.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="15.5" font-weight="700" fill="#111827">2. Pre-Call Guardrails &amp; Budget</text>
+<line x1="359.0" y1="108.0" x2="656.0" y2="108.0" stroke="#B45309" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.55"/>
+<text x="360.0" y="128.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• BudgetTracker: max_steps &amp; max_usd</text>
+<text x="360.0" y="146.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• Identical tool-loop breaker</text>
+<text x="360.0" y="165.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• PII &amp; secret scrubber (Luhn, AWS,</text>
+<text x="360.0" y="183.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">  OpenAI, Anthropic, Stripe, JWT, SSN)</text>
+<text x="360.0" y="202.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• Injection block before upstream LLM</text>
+<path d="M 356.2 272.0 Q 507.8 271.6 658.8 271.6 Q 669.0 270.9 669.0 280.6 Q 670.2 346.5 670.4 413.6 Q 671.2 424.5 660.8 424.4 Q 508.5 425.3 356.5 423.0 Q 344.4 423.4 344.1 414.8 Q 346.3 346.3 344.0 283.3 Q 343.8 270.7 356.2 271.3" fill="#ECFDF5" stroke="#047857" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 353.5 272.2 Q 506.3 271.7 659.5 273.0 Q 671.3 273.4 670.0 283.3 Q 670.6 348.2 670.4 414.5 Q 671.2 423.3 661.2 425.0 Q 507.9 424.0 354.4 425.4 Q 344.8 422.7 346.5 414.4 Q 344.8 346.1 344.7 283.4 Q 346.3 270.9 354.4 273.5" fill="none" stroke="#047857" stroke-width="1.0" opacity="0.55" stroke-linecap="round"/>
+<rect x="606.0" y="282.0" width="54.0" height="20" rx="4" fill="#047857"/>
+<text x="633.0" y="295.5" text-anchor="middle" font-family="'Martian Mono', 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" fill="#FFFFFF">OTEL</text>
+<text x="360.0" y="299.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="15.5" font-weight="700" fill="#111827">3. Post-Call Validation &amp; Profiler</text>
+<line x1="359.0" y1="308.0" x2="656.0" y2="308.0" stroke="#047857" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.55"/>
+<text x="360.0" y="328.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• Untrusted tool output injection scan</text>
+<text x="360.0" y="346.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• Pydantic v2 output_model validation</text>
+<text x="360.0" y="365.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• Bounded auto-retry (max_retries=2)</text>
+<text x="360.0" y="383.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• OTel JSON spans: ms, TTFT, tokens, USD</text>
+<text x="360.0" y="402.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• Flags slowest &amp; costliest bottlenecks</text>
+<path d="M 756.4 72.1 Q 896.2 73.4 1039.7 72.9 Q 1048.6 71.0 1051.4 82.9 Q 1048.6 154.4 1049.8 226.2 Q 1048.8 236.4 1038.9 236.1 Q 899.0 236.6 754.4 236.7 Q 743.8 238.2 745.0 227.5 Q 746.5 152.9 745.2 81.9 Q 745.8 72.3 754.8 70.9" fill="#F3E8FF" stroke="#6D28D9" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 755.1 72.9 Q 899.3 71.9 1040.0 72.9 Q 1049.8 71.7 1050.7 83.1 Q 1050.8 156.2 1049.0 227.1 Q 1048.7 238.3 1039.2 237.1 Q 898.3 236.9 754.9 236.9 Q 745.2 237.4 745.7 226.9 Q 744.7 153.1 743.6 81.4 Q 746.4 71.9 754.0 71.9" fill="none" stroke="#6D28D9" stroke-width="1.0" opacity="0.55" stroke-linecap="round"/>
+<rect x="969.6" y="82.0" width="70.4" height="20" rx="4" fill="#6D28D9"/>
+<text x="1004.8" y="95.5" text-anchor="middle" font-family="'Martian Mono', 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" fill="#FFFFFF">UPSTREAM</text>
+<text x="760.0" y="99.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="15.5" font-weight="700" fill="#111827">4. Upstream LLMs &amp; Tools</text>
+<line x1="759.0" y1="108.0" x2="1036.0" y2="108.0" stroke="#6D28D9" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.55"/>
+<text x="760.0" y="128.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• AWS Bedrock Converse (Nova Lite,</text>
+<text x="760.0" y="146.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">  Claude Haiku 4.5)</text>
+<text x="760.0" y="165.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• OpenAI / Anthropic / local tools</text>
+<text x="760.0" y="183.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• Receives ONLY redacted payloads</text>
+<text x="760.0" y="202.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• Protected by DynamoDB rate-limiter</text>
+<path d="M 755.2 272.1 Q 899.1 273.4 1040.8 271.7 Q 1050.1 272.9 1050.2 281.3 Q 1049.1 349.9 1048.7 412.6 Q 1050.1 423.0 1039.2 424.4 Q 898.6 424.1 756.4 424.3 Q 744.5 424.7 744.1 414.0 Q 745.4 346.5 744.8 283.0 Q 745.2 273.3 754.4 272.4" fill="#FCE7F3" stroke="#BE185D" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 754.8 270.7 Q 898.0 272.0 1038.6 270.9 Q 1050.1 273.2 1049.2 281.5 Q 1050.0 347.5 1051.1 413.9 Q 1050.3 423.1 1039.8 424.6 Q 896.7 424.4 755.3 422.7 Q 745.3 424.5 744.2 412.6 Q 743.9 346.3 744.7 282.3 Q 744.7 270.5 755.0 271.3" fill="none" stroke="#BE185D" stroke-width="1.0" opacity="0.55" stroke-linecap="round"/>
+<rect x="986.0" y="282.0" width="54.0" height="20" rx="4" fill="#BE185D"/>
+<text x="1013.0" y="295.5" text-anchor="middle" font-family="'Martian Mono', 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" fill="#FFFFFF">CLI</text>
+<text x="760.0" y="299.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="15.5" font-weight="700" fill="#111827">5. Trace Store &amp; Typer CLI</text>
+<line x1="759.0" y1="308.0" x2="1036.0" y2="308.0" stroke="#BE185D" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.55"/>
+<text x="760.0" y="328.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• traces.jsonl (OpenTelemetry format)</text>
+<text x="760.0" y="346.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• agent-guard report &lt;traces.jsonl&gt;</text>
+<text x="760.0" y="365.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">  -&gt; p50/p95 flamegraph &amp; bottlenecks</text>
+<text x="760.0" y="383.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">• agent-guard export-evals</text>
+<text x="760.0" y="402.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">  -&gt; Pytest JSONL regression cases</text>
+<path d="M 39.5 467.7 Q 540.2 467.8 1038.8 468.5 Q 1051.4 467.1 1049.5 476.9 Q 1049.5 518.8 1049.9 559.9 Q 1050.8 570.2 1040.0 569.6 Q 538.3 571.4 40.7 571.4 Q 30.0 570.4 29.2 558.6 Q 30.8 520.9 30.1 479.4 Q 31.4 468.8 38.9 469.4" fill="#F1F5F9" stroke="#334155" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 39.7 469.4 Q 541.1 469.1 1041.5 467.4 Q 1051.5 467.9 1050.9 479.4 Q 1050.0 520.1 1050.0 560.2 Q 1048.9 568.8 1041.2 569.2 Q 539.3 569.8 38.8 569.3 Q 29.4 570.0 30.1 559.0 Q 31.0 519.0 28.8 477.8 Q 29.9 466.7 40.4 468.8" fill="none" stroke="#334155" stroke-width="1.0" opacity="0.55" stroke-linecap="round"/>
+<rect x="956.0" y="478.0" width="84.0" height="20" rx="4" fill="#334155"/>
+<text x="998.0" y="491.5" text-anchor="middle" font-family="'Martian Mono', 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" fill="#FFFFFF">SERVERLESS</text>
+<text x="45.0" y="495.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="15.5" font-weight="700" fill="#111827">6. Live Serverless Showcase &amp; Interactive Playground (AWS us-west-2, $0 idle)</text>
+<line x1="44.0" y1="504.0" x2="1036.0" y2="504.0" stroke="#334155" stroke-width="1.1" stroke-dasharray="4 3" opacity="0.55"/>
+<text x="45.0" y="524.0" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">CloudFront CDN  --&gt;  /* Private S3 Bucket (OAC) serving Terminal-Editorial UI + Excalidraw SVGs</text>
+<text x="45.0" y="542.5" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="12.5" fill="#1F2937">                --&gt;  /api/* AWS Lambda Function URL (Python 3.12 + Bedrock Rate-Limiter Layer v2)</text>
+<path d="M 280.0 154.0 Q 310.2 154.0 343.0 154.0" fill="none" stroke="#1D4ED8" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 333.9 158.1 L 343.0 154.0 L 333.9 149.9" fill="none" stroke="#1D4ED8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="270.5" y="132.0" width="82.0" height="18" rx="4" fill="#FFFCF7" stroke="#1D4ED8" stroke-width="1" opacity="0.95"/>
+<text x="311.5" y="145.0" text-anchor="middle" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="11.5" font-weight="600" fill="#1D4ED8">raw prompt</text>
+<path d="M 670.0 154.0 Q 704.3 154.7 743.0 154.0" fill="none" stroke="#B45309" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 733.9 158.3 L 743.0 154.0 L 733.8 150.1" fill="none" stroke="#B45309" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="672.3" y="132.0" width="68.4" height="18" rx="4" fill="#FFFCF7" stroke="#B45309" stroke-width="1" opacity="0.95"/>
+<text x="706.5" y="145.0" text-anchor="middle" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="11.5" font-weight="600" fill="#B45309">scrubbed</text>
+<path d="M 743.0 215.0 Q 707.7 267.5 670.0 322.0" fill="none" stroke="#6D28D9" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 671.8 312.2 L 670.0 322.0 L 678.5 316.8" fill="none" stroke="#6D28D9" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="672.3" y="246.5" width="68.4" height="18" rx="4" fill="#FFFCF7" stroke="#6D28D9" stroke-width="1" opacity="0.95"/>
+<text x="706.5" y="259.5" text-anchor="middle" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="11.5" font-weight="600" fill="#6D28D9">response</text>
+<path d="M 343.0 348.0 Q 250.6 309.6 155.0 268.0" fill="none" stroke="#047857" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 165.0 267.9 L 155.0 268.0 L 161.7 275.4" fill="none" stroke="#047857" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="204.6" y="286.0" width="88.8" height="18" rx="4" fill="#FFFCF7" stroke="#047857" stroke-width="1" opacity="0.95"/>
+<text x="249.0" y="299.0" text-anchor="middle" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="11.5" font-weight="600" fill="#047857">typed model</text>
+<path d="M 670.0 348.0 Q 707.6 350.5 743.0 348.0" fill="none" stroke="#BE185D" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M 734.2 352.7 L 743.0 348.0 L 733.6 344.6" fill="none" stroke="#BE185D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="665.5" y="326.0" width="82.0" height="18" rx="4" fill="#FFFCF7" stroke="#BE185D" stroke-width="1" opacity="0.95"/>
+<text x="706.5" y="339.0" text-anchor="middle" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="11.5" font-weight="600" fill="#BE185D">OTel spans</text>
+<path d="M 508.0 237.0 Q 506.2 254.0 508.0 270.0" fill="none" stroke="#B45309" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="7 5"/>
+<path d="M 503.0 261.4 L 508.0 270.0 L 511.1 260.5" fill="none" stroke="#B45309" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="463.6" y="231.5" width="88.8" height="18" rx="4" fill="#FFFCF7" stroke="#B45309" stroke-width="1" opacity="0.95"/>
+<text x="508.0" y="244.5" text-anchor="middle" font-family="'Virgil', 'Segoe Print', 'Comic Sans MS', sans-serif" font-size="11.5" font-weight="600" fill="#B45309">overhead µs</text>
+</svg>

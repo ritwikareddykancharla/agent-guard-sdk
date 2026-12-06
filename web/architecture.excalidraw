@@ -1,0 +1,522 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "agent-guard-sdk/docs/generate_diagrams.py",
+  "elements": [
+    {
+      "id": "box-1",
+      "type": "rectangle",
+      "x": 30,
+      "y": 88,
+      "width": 250,
+      "height": 178,
+      "angle": 0,
+      "strokeColor": "#1D4ED8",
+      "backgroundColor": "#EEF2FF",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 117,
+      "version": 1,
+      "versionNonce": 201,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-1",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-1",
+      "type": "text",
+      "x": 42,
+      "y": 98,
+      "width": 226,
+      "height": 158,
+      "angle": 0,
+      "strokeColor": "#111827",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "1. Python Agent App\nAny sync or async function\n@guard.trace_and_validate(\n  model=..., output_model=...\n)\nZero framework lock-in\npip install agent-guard-sdk",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-1",
+      "seed": 319,
+      "version": 1,
+      "versionNonce": 401,
+      "isDeleted": false
+    },
+    {
+      "id": "box-2",
+      "type": "rectangle",
+      "x": 345,
+      "y": 72,
+      "width": 325,
+      "height": 165,
+      "angle": 0,
+      "strokeColor": "#B45309",
+      "backgroundColor": "#FEF3C7",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 134,
+      "version": 1,
+      "versionNonce": 202,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-2",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-2",
+      "type": "text",
+      "x": 357,
+      "y": 82,
+      "width": 301,
+      "height": 145,
+      "angle": 0,
+      "strokeColor": "#111827",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "2. Pre-Call Guardrails & Budget\n\u2022 BudgetTracker: max_steps & max_usd\n\u2022 Identical tool-loop breaker\n\u2022 PII & secret scrubber (Luhn, AWS,\n  OpenAI, Anthropic, Stripe, JWT, SSN)\n\u2022 Injection block before upstream LLM",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-2",
+      "seed": 338,
+      "version": 1,
+      "versionNonce": 402,
+      "isDeleted": false
+    },
+    {
+      "id": "box-3",
+      "type": "rectangle",
+      "x": 345,
+      "y": 272,
+      "width": 325,
+      "height": 152,
+      "angle": 0,
+      "strokeColor": "#047857",
+      "backgroundColor": "#ECFDF5",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 151,
+      "version": 1,
+      "versionNonce": 203,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-3",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-3",
+      "type": "text",
+      "x": 357,
+      "y": 282,
+      "width": 301,
+      "height": 132,
+      "angle": 0,
+      "strokeColor": "#111827",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "3. Post-Call Validation & Profiler\n\u2022 Untrusted tool output injection scan\n\u2022 Pydantic v2 output_model validation\n\u2022 Bounded auto-retry (max_retries=2)\n\u2022 OTel JSON spans: ms, TTFT, tokens, USD\n\u2022 Flags slowest & costliest bottlenecks",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-3",
+      "seed": 357,
+      "version": 1,
+      "versionNonce": 403,
+      "isDeleted": false
+    },
+    {
+      "id": "box-4",
+      "type": "rectangle",
+      "x": 745,
+      "y": 72,
+      "width": 305,
+      "height": 165,
+      "angle": 0,
+      "strokeColor": "#6D28D9",
+      "backgroundColor": "#F3E8FF",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 168,
+      "version": 1,
+      "versionNonce": 204,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-4",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-4",
+      "type": "text",
+      "x": 757,
+      "y": 82,
+      "width": 281,
+      "height": 145,
+      "angle": 0,
+      "strokeColor": "#111827",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "4. Upstream LLMs & Tools\n\u2022 AWS Bedrock Converse (Nova Lite,\n  Claude Haiku 4.5)\n\u2022 OpenAI / Anthropic / local tools\n\u2022 Receives ONLY redacted payloads\n\u2022 Protected by DynamoDB rate-limiter",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-4",
+      "seed": 376,
+      "version": 1,
+      "versionNonce": 404,
+      "isDeleted": false
+    },
+    {
+      "id": "box-5",
+      "type": "rectangle",
+      "x": 745,
+      "y": 272,
+      "width": 305,
+      "height": 152,
+      "angle": 0,
+      "strokeColor": "#BE185D",
+      "backgroundColor": "#FCE7F3",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 185,
+      "version": 1,
+      "versionNonce": 205,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-5",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-5",
+      "type": "text",
+      "x": 757,
+      "y": 282,
+      "width": 281,
+      "height": 132,
+      "angle": 0,
+      "strokeColor": "#111827",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "5. Trace Store & Typer CLI\n\u2022 traces.jsonl (OpenTelemetry format)\n\u2022 agent-guard report <traces.jsonl>\n  -> p50/p95 flamegraph & bottlenecks\n\u2022 agent-guard export-evals\n  -> Pytest JSONL regression cases",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-5",
+      "seed": 395,
+      "version": 1,
+      "versionNonce": 405,
+      "isDeleted": false
+    },
+    {
+      "id": "box-6",
+      "type": "rectangle",
+      "x": 30,
+      "y": 468,
+      "width": 1020,
+      "height": 102,
+      "angle": 0,
+      "strokeColor": "#334155",
+      "backgroundColor": "#F1F5F9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 202,
+      "version": 1,
+      "versionNonce": 206,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "txt-6",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "txt-6",
+      "type": "text",
+      "x": 42,
+      "y": 478,
+      "width": 996,
+      "height": 82,
+      "angle": 0,
+      "strokeColor": "#111827",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "text": "6. Live Serverless Showcase & Interactive Playground (AWS us-west-2, $0 idle)\nCloudFront CDN  -->  /* Private S3 Bucket (OAC) serving Terminal-Editorial UI + Excalidraw SVGs\n                -->  /api/* AWS Lambda Function URL (Python 3.12 + Bedrock Rate-Limiter Layer v2)",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": "box-6",
+      "seed": 414,
+      "version": 1,
+      "versionNonce": 406,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-1",
+      "type": "arrow",
+      "x": 280,
+      "y": 154,
+      "width": 63,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#1D4ED8",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          63,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 723,
+      "version": 1,
+      "versionNonce": 801,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-2",
+      "type": "arrow",
+      "x": 670,
+      "y": 154,
+      "width": 73,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#B45309",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          73,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 746,
+      "version": 1,
+      "versionNonce": 802,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-3",
+      "type": "arrow",
+      "x": 743,
+      "y": 215,
+      "width": 73,
+      "height": 107,
+      "angle": 0,
+      "strokeColor": "#6D28D9",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -73,
+          107
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 769,
+      "version": 1,
+      "versionNonce": 803,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-4",
+      "type": "arrow",
+      "x": 343,
+      "y": 348,
+      "width": 188,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#047857",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -188,
+          -80
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 792,
+      "version": 1,
+      "versionNonce": 804,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-5",
+      "type": "arrow",
+      "x": 670,
+      "y": 348,
+      "width": 73,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#BE185D",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          73,
+          0
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 815,
+      "version": 1,
+      "versionNonce": 805,
+      "isDeleted": false
+    },
+    {
+      "id": "arr-6",
+      "type": "arrow",
+      "x": 508,
+      "y": 237,
+      "width": 0,
+      "height": 33,
+      "angle": 0,
+      "strokeColor": "#B45309",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          33
+        ]
+      ],
+      "endArrowhead": "arrow",
+      "seed": 838,
+      "version": 1,
+      "versionNonce": 806,
+      "isDeleted": false
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#FFFCF7",
+    "gridSize": 20
+  },
+  "files": {}
+}

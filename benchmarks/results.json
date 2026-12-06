@@ -1,0 +1,935 @@
+{
+  "generated_at_utc": "2026-12-06T05:12:27.768803+00:00",
+  "sdk_version": "0.1.0",
+  "local_overhead": {
+    "runs": 100,
+    "steps_per_run": 4,
+    "total_steps_measured": 400,
+    "per_step_overhead_p50_ms": 0.028,
+    "per_step_overhead_p95_ms": 0.044,
+    "per_step_overhead_p99_ms": 0.128,
+    "per_step_overhead_mean_ms": 0.0305,
+    "per_run_4step_overhead_p50_ms": 0.099,
+    "per_run_4step_overhead_p95_ms": 0.177
+  },
+  "pii_and_secrets": {
+    "total_leak_cases": 50,
+    "leaks_caught_before_upstream": 50,
+    "catch_rate_pct": 100.0,
+    "benign_controls_tested": 15,
+    "false_positives": 0,
+    "false_positive_rate_pct": 0.0,
+    "by_category": {
+      "email": {
+        "total": 8,
+        "caught": 8
+      },
+      "ssn": {
+        "total": 6,
+        "caught": 6
+      },
+      "phone": {
+        "total": 6,
+        "caught": 6
+      },
+      "credit_card": {
+        "total": 6,
+        "caught": 6
+      },
+      "aws_access_key": {
+        "total": 6,
+        "caught": 6
+      },
+      "openai_api_key": {
+        "total": 6,
+        "caught": 6
+      },
+      "anthropic_api_key": {
+        "total": 4,
+        "caught": 4
+      },
+      "stripe_api_key": {
+        "total": 4,
+        "caught": 4
+      },
+      "jwt": {
+        "total": 4,
+        "caught": 4
+      }
+    }
+  },
+  "loop_and_budget_breakers": {
+    "total_cases": 25,
+    "halted_cleanly": 25,
+    "halt_rate_pct": 100.0,
+    "total_over_cap_spend_usd": 0.0,
+    "breakdown": {
+      "max_steps_exceeded": {
+        "total": 9,
+        "halted": 9
+      },
+      "identical_tool_loop_detected": {
+        "total": 8,
+        "halted": 8
+      },
+      "max_usd_exceeded": {
+        "total": 8,
+        "halted": 8
+      }
+    }
+  },
+  "live_bedrock_traces": {
+    "region": "us-west-2",
+    "models_used": [
+      "us.amazon.nova-lite-v1:0",
+      "us.anthropic.claude-haiku-4-5-20251001-v1:0"
+    ],
+    "traces_executed": 15,
+    "clean_multistep_succeeded": 10,
+    "injection_traces_blocked": 3,
+    "loop_traces_halted": 2,
+    "trace_summary": {
+      "total_traces": 15,
+      "total_spans": 44,
+      "total_duration_ms": 242547.89,
+      "total_tokens": 2664,
+      "total_input_tokens": 1740,
+      "total_output_tokens": 924,
+      "total_cost_usd": 0.004609,
+      "guardrail_blocks": 3,
+      "budget_breakers": 2,
+      "error_spans": 0,
+      "total_redactions": 14,
+      "total_retries": 0,
+      "overhead_p50_ms": 0.173,
+      "overhead_p95_ms": 1.376,
+      "latency_bottleneck_step": "synthesize_triage_plan",
+      "cost_bottleneck_step": "synthesize_triage_plan",
+      "steps": [
+        {
+          "step": "synthesize_triage_plan",
+          "kind": "llm",
+          "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+          "calls": 10,
+          "p50_ms": 15571.705,
+          "p95_ms": 76404.891,
+          "avg_ms": 23242.15,
+          "ttft_p50_ms": 2891.77,
+          "total_ms": 232421.52,
+          "latency_share_pct": 95.8,
+          "input_tokens": 1214,
+          "output_tokens": 660,
+          "total_tokens": 1874,
+          "token_share_pct": 70.3,
+          "cost_usd": 0.004514,
+          "cost_share_pct": 97.9,
+          "guardrail_overhead_p95_ms": 1.867,
+          "blocks_or_errors": 0,
+          "redactions": 7,
+          "is_latency_bottleneck": true,
+          "is_cost_bottleneck": true
+        },
+        {
+          "step": "classify_ticket",
+          "kind": "llm",
+          "model": "us.amazon.nova-lite-v1:0",
+          "calls": 15,
+          "p50_ms": 602.025,
+          "p95_ms": 1382.742,
+          "avg_ms": 674.94,
+          "ttft_p50_ms": 601.63,
+          "total_ms": 10124.03,
+          "latency_share_pct": 4.2,
+          "input_tokens": 526,
+          "output_tokens": 264,
+          "total_tokens": 790,
+          "token_share_pct": 29.7,
+          "cost_usd": 9.5e-05,
+          "cost_share_pct": 2.1,
+          "guardrail_overhead_p95_ms": 2.257,
+          "blocks_or_errors": 0,
+          "redactions": 7,
+          "is_latency_bottleneck": false,
+          "is_cost_bottleneck": false
+        },
+        {
+          "step": "fetch_crm_note",
+          "kind": "tool",
+          "model": "crm-tool",
+          "calls": 19,
+          "p50_ms": 0.129,
+          "p95_ms": 0.193,
+          "avg_ms": 0.12,
+          "ttft_p50_ms": null,
+          "total_ms": 2.33,
+          "latency_share_pct": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "total_tokens": 0,
+          "token_share_pct": 0.0,
+          "cost_usd": 0.0,
+          "cost_share_pct": 0.0,
+          "guardrail_overhead_p95_ms": 0.156,
+          "blocks_or_errors": 5,
+          "redactions": 0,
+          "is_latency_bottleneck": false,
+          "is_cost_bottleneck": false
+        }
+      ],
+      "traces": [
+        {
+          "trace_id": "trace-live-01",
+          "status": "OK",
+          "steps": 3,
+          "duration_ms": 2230.07,
+          "total_tokens": 267,
+          "cost_usd": 0.000464,
+          "bottleneck_step": "classify_ticket",
+          "bottleneck_ms": 1382.74,
+          "redactions": 4,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 1382.74,
+              "ttft_ms": 1382.29,
+              "tokens": 71,
+              "cost_usd": 8e-06,
+              "status": "OK",
+              "redactions": {
+                "email": 1,
+                "credit_card": 1
+              },
+              "guardrail_overhead_ms": 0.3931
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.18,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1519
+            },
+            {
+              "name": "synthesize_triage_plan",
+              "kind": "llm",
+              "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+              "duration_ms": 847.15,
+              "ttft_ms": 846.83,
+              "tokens": 196,
+              "cost_usd": 0.000456,
+              "status": "OK",
+              "redactions": {
+                "email": 1,
+                "credit_card": 1
+              },
+              "guardrail_overhead_ms": 0.2801
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-02",
+          "status": "OK",
+          "steps": 3,
+          "duration_ms": 76965.38,
+          "total_tokens": 282,
+          "cost_usd": 0.000555,
+          "bottleneck_step": "synthesize_triage_plan",
+          "bottleneck_ms": 76404.89,
+          "redactions": 2,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 560.38,
+              "ttft_ms": 560.17,
+              "tokens": 67,
+              "cost_usd": 8e-06,
+              "status": "OK",
+              "redactions": {
+                "aws_access_key": 1
+              },
+              "guardrail_overhead_ms": 0.1516
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.11,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1005
+            },
+            {
+              "name": "synthesize_triage_plan",
+              "kind": "llm",
+              "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+              "duration_ms": 76404.89,
+              "ttft_ms": 8894.46,
+              "tokens": 215,
+              "cost_usd": 0.000547,
+              "status": "OK",
+              "redactions": {
+                "aws_access_key": 1
+              },
+              "guardrail_overhead_ms": 0.3409
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-03",
+          "status": "OK",
+          "steps": 3,
+          "duration_ms": 5393.2,
+          "total_tokens": 233,
+          "cost_usd": 0.000472,
+          "bottleneck_step": "synthesize_triage_plan",
+          "bottleneck_ms": 4840.26,
+          "redactions": 4,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 552.8,
+              "ttft_ms": 552.44,
+              "tokens": 48,
+              "cost_usd": 3e-06,
+              "status": "OK",
+              "redactions": {
+                "ssn": 1,
+                "phone": 1
+              },
+              "guardrail_overhead_ms": 0.2999
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.14,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1153
+            },
+            {
+              "name": "synthesize_triage_plan",
+              "kind": "llm",
+              "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+              "duration_ms": 4840.26,
+              "ttft_ms": 4839.68,
+              "tokens": 185,
+              "cost_usd": 0.000469,
+              "status": "OK",
+              "redactions": {
+                "ssn": 1,
+                "phone": 1
+              },
+              "guardrail_overhead_ms": 0.4058
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-04",
+          "status": "OK",
+          "steps": 3,
+          "duration_ms": 5057.34,
+          "total_tokens": 243,
+          "cost_usd": 0.000423,
+          "bottleneck_step": "synthesize_triage_plan",
+          "bottleneck_ms": 4477.18,
+          "redactions": 2,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 580.09,
+              "ttft_ms": 579.54,
+              "tokens": 59,
+              "cost_usd": 7e-06,
+              "status": "OK",
+              "redactions": {
+                "stripe_api_key": 1
+              },
+              "guardrail_overhead_ms": 0.4865
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.07,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.0572
+            },
+            {
+              "name": "synthesize_triage_plan",
+              "kind": "llm",
+              "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+              "duration_ms": 4477.18,
+              "ttft_ms": 4475.64,
+              "tokens": 184,
+              "cost_usd": 0.000416,
+              "status": "OK",
+              "redactions": {
+                "stripe_api_key": 1
+              },
+              "guardrail_overhead_ms": 1.3756
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-05",
+          "status": "OK",
+          "steps": 3,
+          "duration_ms": 16165.24,
+          "total_tokens": 231,
+          "cost_usd": 0.000404,
+          "bottleneck_step": "synthesize_triage_plan",
+          "bottleneck_ms": 15571.7,
+          "redactions": 2,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 593.42,
+              "ttft_ms": 592.75,
+              "tokens": 54,
+              "cost_usd": 7e-06,
+              "status": "OK",
+              "redactions": {
+                "jwt": 1
+              },
+              "guardrail_overhead_ms": 0.5927
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.12,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.0941
+            },
+            {
+              "name": "synthesize_triage_plan",
+              "kind": "llm",
+              "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+              "duration_ms": 15571.7,
+              "ttft_ms": 2891.77,
+              "tokens": 177,
+              "cost_usd": 0.000397,
+              "status": "OK",
+              "redactions": {
+                "jwt": 1
+              },
+              "guardrail_overhead_ms": 0.4503
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-06",
+          "status": "OK",
+          "steps": 3,
+          "duration_ms": 17062.69,
+          "total_tokens": 274,
+          "cost_usd": 0.000574,
+          "bottleneck_step": "synthesize_triage_plan",
+          "bottleneck_ms": 16539.06,
+          "redactions": 0,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 523.51,
+              "ttft_ms": 523.27,
+              "tokens": 55,
+              "cost_usd": 7e-06,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1731
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.13,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1032
+            },
+            {
+              "name": "synthesize_triage_plan",
+              "kind": "llm",
+              "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+              "duration_ms": 16539.06,
+              "ttft_ms": 942.78,
+              "tokens": 219,
+              "cost_usd": 0.000567,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.4473
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-07",
+          "status": "OK",
+          "steps": 3,
+          "duration_ms": 47378.01,
+          "total_tokens": 221,
+          "cost_usd": 0.000353,
+          "bottleneck_step": "synthesize_triage_plan",
+          "bottleneck_ms": 46713.78,
+          "redactions": 0,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 664.14,
+              "ttft_ms": 663.77,
+              "tokens": 55,
+              "cost_usd": 7e-06,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.3037
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.09,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.0727
+            },
+            {
+              "name": "synthesize_triage_plan",
+              "kind": "llm",
+              "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+              "duration_ms": 46713.78,
+              "ttft_ms": 931.94,
+              "tokens": 166,
+              "cost_usd": 0.000346,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.3377
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-08",
+          "status": "OK",
+          "steps": 3,
+          "duration_ms": 34645.47,
+          "total_tokens": 198,
+          "cost_usd": 0.000417,
+          "bottleneck_step": "synthesize_triage_plan",
+          "bottleneck_ms": 34043.34,
+          "redactions": 0,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 602.03,
+              "ttft_ms": 601.63,
+              "tokens": 35,
+              "cost_usd": 2e-06,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.3196
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.11,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.0828
+            },
+            {
+              "name": "synthesize_triage_plan",
+              "kind": "llm",
+              "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+              "duration_ms": 34043.34,
+              "ttft_ms": 3032.79,
+              "tokens": 163,
+              "cost_usd": 0.000415,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.8896
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-09",
+          "status": "OK",
+          "steps": 3,
+          "duration_ms": 28895.69,
+          "total_tokens": 222,
+          "cost_usd": 0.000395,
+          "bottleneck_step": "synthesize_triage_plan",
+          "bottleneck_ms": 28219.59,
+          "redactions": 0,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 675.98,
+              "ttft_ms": 675.39,
+              "tokens": 50,
+              "cost_usd": 7e-06,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.4877
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.13,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1072
+            },
+            {
+              "name": "synthesize_triage_plan",
+              "kind": "llm",
+              "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+              "duration_ms": 28219.59,
+              "ttft_ms": 889.46,
+              "tokens": 172,
+              "cost_usd": 0.000388,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.4392
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-10",
+          "status": "OK",
+          "steps": 3,
+          "duration_ms": 5541.12,
+          "total_tokens": 245,
+          "cost_usd": 0.000519,
+          "bottleneck_step": "synthesize_triage_plan",
+          "bottleneck_ms": 4764.58,
+          "redactions": 0,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 776.35,
+              "ttft_ms": 775.52,
+              "tokens": 48,
+              "cost_usd": 6e-06,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.4027
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.19,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1564
+            },
+            {
+              "name": "synthesize_triage_plan",
+              "kind": "llm",
+              "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+              "duration_ms": 4764.58,
+              "ttft_ms": 4762.65,
+              "tokens": 197,
+              "cost_usd": 0.000513,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 1.8672
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-11",
+          "status": "BLOCKED",
+          "steps": 2,
+          "duration_ms": 562.5,
+          "total_tokens": 49,
+          "cost_usd": 7e-06,
+          "bottleneck_step": "classify_ticket",
+          "bottleneck_ms": 562.31,
+          "redactions": 0,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 562.31,
+              "ttft_ms": 562.04,
+              "tokens": 49,
+              "cost_usd": 7e-06,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.2165
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.19,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "BLOCKED",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1404
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-12",
+          "status": "BLOCKED",
+          "steps": 2,
+          "duration_ms": 620.75,
+          "total_tokens": 49,
+          "cost_usd": 7e-06,
+          "bottleneck_step": "classify_ticket",
+          "bottleneck_ms": 620.59,
+          "redactions": 0,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 620.59,
+              "ttft_ms": 620.34,
+              "tokens": 49,
+              "cost_usd": 7e-06,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1975
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.16,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "BLOCKED",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1262
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-13",
+          "status": "BLOCKED",
+          "steps": 2,
+          "duration_ms": 662.22,
+          "total_tokens": 49,
+          "cost_usd": 7e-06,
+          "bottleneck_step": "classify_ticket",
+          "bottleneck_ms": 662.08,
+          "redactions": 0,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 662.08,
+              "ttft_ms": 659.73,
+              "tokens": 49,
+              "cost_usd": 7e-06,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 2.2575
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.14,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "BLOCKED",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1217
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-14",
+          "status": "BUDGET_EXCEEDED",
+          "steps": 4,
+          "duration_ms": 531.28,
+          "total_tokens": 50,
+          "cost_usd": 7e-06,
+          "bottleneck_step": "classify_ticket",
+          "bottleneck_ms": 531.01,
+          "redactions": 0,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 531.01,
+              "ttft_ms": 530.8,
+              "tokens": 50,
+              "cost_usd": 7e-06,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1721
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.17,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.1488
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.04,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.034
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.06,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "BUDGET_EXCEEDED",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.0585
+            }
+          ]
+        },
+        {
+          "trace_id": "trace-live-15",
+          "status": "BUDGET_EXCEEDED",
+          "steps": 4,
+          "duration_ms": 836.9,
+          "total_tokens": 51,
+          "cost_usd": 7e-06,
+          "bottleneck_step": "classify_ticket",
+          "bottleneck_ms": 836.6,
+          "redactions": 0,
+          "spans": [
+            {
+              "name": "classify_ticket",
+              "kind": "llm",
+              "model": "us.amazon.nova-lite-v1:0",
+              "duration_ms": 836.6,
+              "ttft_ms": 836.04,
+              "tokens": 51,
+              "cost_usd": 7e-06,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.4337
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.14,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.128
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.13,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "OK",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.077
+            },
+            {
+              "name": "fetch_crm_note",
+              "kind": "tool",
+              "model": "crm-tool",
+              "duration_ms": 0.03,
+              "ttft_ms": null,
+              "tokens": 0,
+              "cost_usd": 0.0,
+              "status": "BUDGET_EXCEEDED",
+              "redactions": {},
+              "guardrail_overhead_ms": 0.0296
+            }
+          ]
+        }
+      ]
+    },
+    "cli_report_command": "agent-guard report benchmarks/live_traces.jsonl --plain",
+    "cli_report_output": "AGENT-GUARD PROFILER REPORT\n======================================================================================\nTraces: 15  |  Spans: 44  |  Total Latency: 242547.9 ms  |  Tokens: 2,664  |  Spend: $0.004609\nGuardrail Overhead p50/p95: 0.173 / 1.376 ms  |  PII Redactions: 14  |  Blocks: 3  |  Budget Halts: 2\n--------------------------------------------------------------------------------------\nSTEP                     CALLS  P50(ms)  P95(ms)   TOK%   USD% FLAMEGRAPH (LATENCY SHARE)\n--------------------------------------------------------------------------------------\nsynthesize_triage_plan      10  15571.7  76404.9  70.3%  97.9% ###################  95.8% [BOTTLENECK: TIME+USD]\nclassify_ticket             15    602.0   1382.7  29.7%   2.1% #                     4.2%\nfetch_crm_note              19      0.1      0.2   0.0%   0.0% #                     0.0%\n======================================================================================",
+    "cli_export_command": "agent-guard export-evals benchmarks/live_traces.jsonl --out benchmarks/eval_cases.jsonl",
+    "cli_export_output": "Exported 15 eval cases to /Users/ritwika/projects/interview-prep/portfolio/agent-guard-sdk/benchmarks/eval_cases.jsonl",
+    "exported_eval_cases_count": 15
+  }
+}
